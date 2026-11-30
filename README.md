@@ -1,8 +1,8 @@
 # Hey there! 👋 
 
-I'm Kert Karbe a **robotics engineer and computer science graduate** with a strong interest in autonomous systems, robotics, simulation and intelligent software 🧑‍💻.
+I'm Kert Karbe a **robotics engineer and computer science graduate** with a strong interest in autonomous systems, robotics, simulation and intelligent software 🧑‍💻
 
-🎓 I hold an **M.Sc. in Computer Science from Tallinn University of Technology (TalTech)** and a **B.Sc. in Robotics Engineering from Tallinn University of Applied Sciences (TKTK)**.
+🎓 I hold an **M.Sc. in Computer Science from Tallinn University of Technology (TalTech)** and a **B.Sc. in Robotics Engineering from Tallinn University of Applied Sciences (TKTK)** 🎓
 
 I enjoy working at the intersection of **software development and robotics engineering** — building systems that can sense their environment, make decisions and navigate autonomously 🛜
 
@@ -61,14 +61,15 @@ Python · C/C++ · [C#](https://www.freecodecamp.org/certification/super-kert25/
 **Development:**
 Git · GitHub · Linux · VS Code · Shell scripting
 
-Most of these technologies are used directly in my [Stretch 3 MuJoCo / TalTech AI-Lab project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3), while autonomous exploration and navigation development can be found in the [Navigator project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/navigator-main). 🤖
+Most of these technologies are used directly in my [MuJoCo Stretch 3 / TalTech AI-Lab project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3), while autonomous exploration and navigation development can be found in the [Navigator project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/navigator-main). 🤖
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Courses
 
 - [Foundational C# with Microsoft — freeCodeCamp](https://www.freecodecamp.org/certification/super-kert25/foundational-c-sharp-with-microsoft)
-
+- [Software Architecture — University of Alberta, Coursera](https://coursera.org/share/bf9a62c5219f5265f302b7b7f81e134b)
+- [Service-Oriented Architecture — University of Alberta, Coursera](https://www.coursera.org/account/accomplishments/certificate/97A38KFV2FTC)
 ---
 
 ## 🌍 Human languages
