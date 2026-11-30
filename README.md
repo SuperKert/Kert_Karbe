@@ -53,15 +53,15 @@ One of my current research directions is investigating whether **predicted infor
 Python · C/C++ · [C#](https://www.freecodecamp.org/certification/super-kert25/foundational-c-sharp-with-microsoft) · Bash
 
 **Robotics:**
-[ROS 2](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) · [Nav2](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) · [SLAM Toolbox](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) · [MuJoCo](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) · [RoboCasa](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) 
+ROS 2· Nav2 · SLAM Toolbox · MuJoCo · RoboCasa
 
 **Perception:**
-[LiDAR](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3) · RGB-D · computer vision · sensor integration
+LiDAR · RGB-D · computer vision · sensor integration
 
 **Development:**
 Git · GitHub · Linux · VS Code · Shell scripting
 
-Most of these technologies are used directly in my [MuJoCo Stretch 3 / TalTech AI-Lab project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3), while autonomous exploration and navigation development can be found in the [Navigator project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/navigator-main). 🤖
+Most of these technologies are used directly in my [MuJoCo Stretch 3 / TalTech AI-Lab project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/mujoco-stretch3), while autonomous exploration and navigation development can be found in the [Navigator project](https://github.com/SuperKert/Hello-Robot-Stretch3-/tree/main/navigator-main) 🤖
 
 ---
 
